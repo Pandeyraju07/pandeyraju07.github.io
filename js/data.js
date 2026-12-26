@@ -19,9 +19,9 @@ export const PORTFOLIO_DATA = {
     socials: {
       github: "https://github.com/Pandeyraju07",
       linkedin: "https://www.linkedin.com/in/raju-kumar-pandey/",
-      leetcode: "https://leetcode.com/u/pandeyraju071",
+      leetcode: "https://leetcode.com/u/pandeyraju07/",
       portfolio: "https://raju-kumar-pandey-portfolio.vercel.app/",
-      resumeUrl: "resume.html"
+      resumeUrl: "Raju_Kumar_Pandey_Resume.pdf"
     },
     typingTitles: [
       "Java Backend Engineer",
@@ -32,8 +32,8 @@ export const PORTFOLIO_DATA = {
     ],
     metrics: [
       { value: "100+", label: "REST APIs Shipped", detail: "Enterprise endpoints across HRMS, Prepaid Card, and Fintech platforms" },
-      { value: "01+", label: "Years Experience", detail: "Production enterprise systems at Emerald Business Ventures" },
-      { value: "300+", label: "DSA Problems Solved", detail: "Competitive programming on LeetCode & GeeksforGeeks" },
+      { value: "1.6+", label: "Years Experience", detail: "Production enterprise systems at Emerald Business Ventures" },
+      { value: "17", label: "Veylo HRMS Microservices", detail: "Designed and built as sole creator" },
       { value: "7.9", label: "Academic CGPA", detail: "B.Tech in Computer Science & Engineering (2021-2025)" }
     ],
     education: {
@@ -347,40 +347,32 @@ export const PORTFOLIO_DATA = {
 
   repos: [
     {
-      name: "emerald-backend-services",
-      description: "Enterprise Spring Boot microservices backend featuring JWT authentication, RBAC filters, RabbitMQ message brokers, and MySQL transactional data layers.",
+      name: "staynext",
+      description: "PG and rental marketplace with a Spring Boot REST API and a Kotlin Android app.",
       language: "Java",
-      stars: 18,
-      forks: 4,
-      url: "https://github.com/Pandeyraju07",
-      tags: ["Java 17", "Spring Boot 3", "RabbitMQ", "MySQL", "JWT"]
+      url: "https://github.com/Pandeyraju07/staynext",
+      tags: ["Java 21", "Spring Boot", "MySQL", "Jetpack Compose"]
     },
     {
-      name: "emerald-android-hrms",
-      description: "Production Android application built with Kotlin and Jetpack Compose featuring geo-fenced attendance, leave application wizards, and secure Retrofit client.",
+      name: "sonexa-backend",
+      description: "REST API for a music streaming app.",
+      language: "Java",
+      url: "https://github.com/Pandeyraju07/sonexa-backend",
+      tags: ["Java 17", "Spring Boot", "JWT", "MySQL"]
+    },
+    {
+      name: "sonexa-user",
+      description: "Music streaming app for Android.",
       language: "Kotlin",
-      stars: 14,
-      forks: 3,
-      url: "https://github.com/Pandeyraju07",
-      tags: ["Kotlin", "Jetpack Compose", "MVVM", "Retrofit 2", "Coroutines"]
+      url: "https://github.com/Pandeyraju07/sonexa-user",
+      tags: ["Kotlin", "Jetpack Compose", "Media3"]
     },
     {
-      name: "prepaid-card-ledger-service",
-      description: "Asynchronous card lot generation engine and double-entry wallet balance ledger with idempotency filters and dead-letter queues.",
+      name: "backend-engineering-lab",
+      description: "Java and Spring Boot practice, organised by topic.",
       language: "Java",
-      stars: 12,
-      forks: 2,
-      url: "https://github.com/Pandeyraju07",
-      tags: ["Spring Boot", "RabbitMQ", "Fintech", "ACID Transactions"]
-    },
-    {
-      name: "dsa-core-problem-solutions",
-      description: "Curated collection of 300+ algorithm and data structure solutions spanning trees, graphs, dynamic programming, and concurrency in Java.",
-      language: "Java",
-      stars: 29,
-      forks: 8,
-      url: "https://github.com/Pandeyraju07",
-      tags: ["Algorithms", "Data Structures", "LeetCode", "Java 17"]
+      url: "https://github.com/Pandeyraju07/backend-engineering-lab",
+      tags: ["Java", "Spring Boot"]
     }
   ]
 };

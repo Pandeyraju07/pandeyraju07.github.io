@@ -370,7 +370,7 @@ function initResumeModal() {
 
   if (printBtn) {
     printBtn.addEventListener('click', () => {
-      window.open('resume.html', '_blank');
+      window.open('Raju_Kumar_Pandey_Resume.pdf', '_blank');
     });
   }
 
